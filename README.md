@@ -17,7 +17,6 @@ BaWay.id adalah sebuah prototipe aplikasi web (Minimum Viable Product) yang memf
 
 ## Cara Instalasi & Menjalankan Aplikasi Lokal
 Bagi penguji atau pengguna yang ingin menjalankan aplikasi ini di mesin lokal, silakan ikuti langkah berikut:
-
 1. *Clone* repositori ini: `git clone [URL_GITHUB_KAMU]`
 2. Masuk ke direktori proyek: `cd utspro45`
 3. Install dependensi Composer: `composer install`
